@@ -1,0 +1,3 @@
+M07: Matching Engine & Dispatch Workflow - integrate request matching with PostGIS proximity search, trigger logistics assignment, and proof-of-delivery workflow. Key files: update match.service.ts to consume requests, update logistics.service.ts dispatch logic, ensure org isolation throughout.
+
+The M07 milestone will integrate the request matching with the existing PostGIS-based proximity matching in `match.service.ts`, trigger logistics dispatch via the `logistics.service.ts`, and complete the end-to-end flow from food request → match → delivery assignment → proof of delivery.

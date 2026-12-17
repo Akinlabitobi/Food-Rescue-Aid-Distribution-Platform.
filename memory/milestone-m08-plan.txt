@@ -1,0 +1,3 @@
+M08: Payment Integration & NGN Transactions - integrate Paystack/Flutterwave payment gateway for NGN transactions, implement payment confirmation workflow linking to donation listings and requests.
+
+The M08 milestone will add payment processing capabilities to the AB-HUB platform, enabling NGN transactions via Paystack or Flutterwave APIs. This includes creating payment intents, verifying transactions, and linking payments to donation/listing or request records for ESG impact tracking.
